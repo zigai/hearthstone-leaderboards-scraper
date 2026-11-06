@@ -1,12 +1,14 @@
 # Hearthstone leaderboards scraper
 
 # Installation
-```
+
+```text
 pip install git+https://github.com/zigai/hearthstone-leaderboards-scraper.git
 ```
 
 # Usage
-```
+
+```text
 usage: hs-leaderboards-scraper [-h] [-d] [-u] [-p] [-m] [-o] [-n] [-b] GAME-MODE REGION SEASON-ID
 
 Scrapes leaderboard data for specified game mode, region and season.
