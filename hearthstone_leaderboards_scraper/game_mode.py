@@ -7,6 +7,6 @@ class GameMode(StrEnum):
     STANDARD = "standard"
     WILD = "wild"
     CLASSIC = "classic"
-    MERCEANARY = "mercenaries"
+    MERCENARIES = "mercenaries"
     ARENA = "arena"
     TWIST = "twist"

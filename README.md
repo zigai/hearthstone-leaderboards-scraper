@@ -14,7 +14,7 @@ usage: hs-leaderboards-scraper [-h] [-d] [-u] [-p] [-m] [-o] [-n] [-b] GAME-MODE
 Scrapes leaderboard data for specified game mode, region and season.
 
 positional arguments:
-  GAME-MODE                             Hearthstone game mode [choices: BATTLEGROUNDS, BATTLEGROUNDS_DUO, STANDARD, WILD, ClASSIC, MERCEANARY, ARENA, TWIST] (*)
+  GAME-MODE                             Hearthstone game mode [choices: BATTLEGROUNDS, BATTLEGROUNDS_DUO, STANDARD, WILD, ClASSIC, MERCENARIES, ARENA, TWIST] (*)
   REGION                                Leaderboards region [choices: EUROPE, AMERICAS, ASIA_PACIFIC] (*)
   SEASON-ID                             Season ID [type: str] (*)
 
